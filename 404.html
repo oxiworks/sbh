@@ -90,7 +90,9 @@
 
 /* [당직] 연초록 배경 + 숲속 진한 녹색 글씨 */
 .status-당직 { background-color: #ebfbee !important; }
-.week-block tr:not(.row-날짜):not(.row-공휴일) td.status-당직 { color: #065f46 !important; font-weight: 600 !important; }
+/* font-weight를 600에서 normal로 변경하여 일반 글씨체로 표시합니다. */
+.week-block tr:not(.row-날짜):not(.row-공휴일) td.status-당직 { color: #065f46 !important; font-weight: normal !important; }
+
 
 /* [비번] 밝은 연회색 배경 + 무난한 진회색 글씨 */
 .status-비번 { background-color: #f1f3f5 !important; }
@@ -378,13 +380,22 @@
 
 
 
+
                         // 2. 상단 칩 선택 필터링 검사 (HTML 태그를 떼어내고 순수 이름으로만 비교)
                         const pureText = cellText.split("<span")[0];
                         if (selectedName && pureText === selectedName) {
-                            td.style.backgroundColor = "rgba(52, 152, 219, 0.2)";
-                            td.style.color = "var(--dark-blue)";
-                            td.style.fontWeight = "bold";
+                            // !important를 붙여서 강력한 CSS 우선순위를 뚫고 하이라이트를 적용합니다.
+                            td.style.setProperty('background-color', 'rgba(52, 152, 219, 0.35)', 'important');
+                            td.style.setProperty('color', 'var(--dark-blue)', 'important');
+                            td.style.setProperty('font-weight', 'bold', 'important');
                         }
+
+
+
+
+
+
+
 
                         td.innerHTML = cellText;
                         tr.appendChild(td);

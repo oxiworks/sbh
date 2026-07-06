@@ -428017,3 +428017,141 @@ From_service
 [[2026-07-06 20:26:03]_bio_alarm.py] [TASK:11] 검사 시작 - 열린동-주민소통라운지 방송장비 켜기
 [[2026-07-06 20:26:03]_bio_alarm.py] [TASK:11] SKIP 요일 불일치 (월 not in ['목', '금'])
 [[2026-07-06 20:26:03]_bio_alarm.py] [TASK:12] 검사 시작 - 공용부 냉난방기 전원 끄기(미화여사님 청소 중 켜둠)
+[[2026-07-06 20:27:35]_bio_alarm.py] [CHECK] 분 검사 시작: 20:27
+[[2026-07-06 20:27:35]_bio_alarm.py] [DATE] today=2026/07/06, yesterday=2026/07/05, weekday=월
+[[2026-07-06 20:27:35]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[[2026-07-06 20:27:35]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[[2026-07-06 20:27:35]_bio_alarm.py] [POSITION] 야간 위치 발견: 지원동
+[[2026-07-06 20:27:35]_bio_alarm.py] [POSITION] 위치 없음
+[[2026-07-06 20:27:35]_bio_alarm.py] [STATUS] today_type=야간, yesterday_type=휴무, pos_today=지원동, pos_yesterday=None, weekend=False, holiday=False
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK] 총 task 수: 14
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20260706 > 20260519)
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:1] 검사 시작 - 환풍기 및 냉난방기 OFF (저녁)
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:2] 검사 시작 - 전등 OFF
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 OFF
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:8] 검사 시작 - 절전 냉난방기 OFF (18시)
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:9] 검사 시작 - 절전 냉난방기 OFF (21시)
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:10] 검사 시작 - 절전 냉난방기 OFF (24시)
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:11] 검사 시작 - 열린동-주민소통라운지 방송장비 켜기
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:11] SKIP 요일 불일치 (월 not in ['목', '금'])
+[[2026-07-06 20:27:35]_bio_alarm.py] [TASK:12] 검사 시작 - 공용부 냉난방기 전원 끄기(미화여사님 청소 중 켜둠)
+[[2026-07-06 20:28:21]_bio_alarm.py] [CHECK] 분 검사 시작: 20:28
+[[2026-07-06 20:28:21]_bio_alarm.py] [DATE] today=2026/07/06, yesterday=2026/07/05, weekday=월
+[[2026-07-06 20:28:21]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[[2026-07-06 20:28:21]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[[2026-07-06 20:28:21]_bio_alarm.py] [POSITION] 야간 위치 발견: 지원동
+[[2026-07-06 20:28:21]_bio_alarm.py] [POSITION] 위치 없음
+[[2026-07-06 20:28:21]_bio_alarm.py] [STATUS] today_type=야간, yesterday_type=휴무, pos_today=지원동, pos_yesterday=None, weekend=False, holiday=False
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK] 총 task 수: 14
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20260706 > 20260519)
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:1] 검사 시작 - 환풍기 및 냉난방기 OFF (저녁)
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:2] 검사 시작 - 전등 OFF
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 OFF
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:8] 검사 시작 - 절전 냉난방기 OFF (18시)
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:9] 검사 시작 - 절전 냉난방기 OFF (21시)
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:10] 검사 시작 - 절전 냉난방기 OFF (24시)
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:11] 검사 시작 - 열린동-주민소통라운지 방송장비 켜기
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:11] SKIP 요일 불일치 (월 not in ['목', '금'])
+[[2026-07-06 20:28:21]_bio_alarm.py] [TASK:12] 검사 시작 - 공용부 냉난방기 전원 끄기(미화여사님 청소 중 켜둠)
+[[2026-07-06 20:29:07]_bio_alarm.py] [CHECK] 분 검사 시작: 20:29
+[[2026-07-06 20:29:07]_bio_alarm.py] [DATE] today=2026/07/06, yesterday=2026/07/05, weekday=월
+[[2026-07-06 20:29:07]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[[2026-07-06 20:29:07]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[[2026-07-06 20:29:07]_bio_alarm.py] [POSITION] 야간 위치 발견: 지원동
+[[2026-07-06 20:29:07]_bio_alarm.py] [POSITION] 위치 없음
+[[2026-07-06 20:29:07]_bio_alarm.py] [STATUS] today_type=야간, yesterday_type=휴무, pos_today=지원동, pos_yesterday=None, weekend=False, holiday=False
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK] 총 task 수: 14
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20260706 > 20260519)
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:1] 검사 시작 - 환풍기 및 냉난방기 OFF (저녁)
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:2] 검사 시작 - 전등 OFF
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 OFF
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:8] 검사 시작 - 절전 냉난방기 OFF (18시)
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:9] 검사 시작 - 절전 냉난방기 OFF (21시)
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:10] 검사 시작 - 절전 냉난방기 OFF (24시)
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:11] 검사 시작 - 열린동-주민소통라운지 방송장비 켜기
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:11] SKIP 요일 불일치 (월 not in ['목', '금'])
+[[2026-07-06 20:29:07]_bio_alarm.py] [TASK:12] 검사 시작 - 공용부 냉난방기 전원 끄기(미화여사님 청소 중 켜둠)
+[[2026-07-06 20:30:39]_bio_alarm.py] [CHECK] 분 검사 시작: 20:30
+[[2026-07-06 20:30:39]_bio_alarm.py] [DATE] today=2026/07/06, yesterday=2026/07/05, weekday=월
+[[2026-07-06 20:30:39]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[[2026-07-06 20:30:39]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[[2026-07-06 20:30:39]_bio_alarm.py] [POSITION] 야간 위치 발견: 지원동
+[[2026-07-06 20:30:39]_bio_alarm.py] [POSITION] 위치 없음
+[[2026-07-06 20:30:39]_bio_alarm.py] [STATUS] today_type=야간, yesterday_type=휴무, pos_today=지원동, pos_yesterday=None, weekend=False, holiday=False
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK] 총 task 수: 14
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20260706 > 20260519)
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:1] 검사 시작 - 환풍기 및 냉난방기 OFF (저녁)
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:2] 검사 시작 - 전등 OFF
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 OFF
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:8] 검사 시작 - 절전 냉난방기 OFF (18시)
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:9] 검사 시작 - 절전 냉난방기 OFF (21시)
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:10] 검사 시작 - 절전 냉난방기 OFF (24시)
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:11] 검사 시작 - 열린동-주민소통라운지 방송장비 켜기
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:11] SKIP 요일 불일치 (월 not in ['목', '금'])
+[[2026-07-06 20:30:39]_bio_alarm.py] [TASK:12] 검사 시작 - 공용부 냉난방기 전원 끄기(미화여사님 청소 중 켜둠)
+[[2026-07-06 20:31:25]_bio_alarm.py] [CHECK] 분 검사 시작: 20:31
+[[2026-07-06 20:31:25]_bio_alarm.py] [DATE] today=2026/07/06, yesterday=2026/07/05, weekday=월
+[[2026-07-06 20:31:25]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[[2026-07-06 20:31:25]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[[2026-07-06 20:31:25]_bio_alarm.py] [POSITION] 야간 위치 발견: 지원동
+[[2026-07-06 20:31:25]_bio_alarm.py] [POSITION] 위치 없음
+[[2026-07-06 20:31:25]_bio_alarm.py] [STATUS] today_type=야간, yesterday_type=휴무, pos_today=지원동, pos_yesterday=None, weekend=False, holiday=False
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK] 총 task 수: 14
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20260706 > 20260519)
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:1] 검사 시작 - 환풍기 및 냉난방기 OFF (저녁)
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:2] 검사 시작 - 전등 OFF
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 OFF
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:8] 검사 시작 - 절전 냉난방기 OFF (18시)
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:9] 검사 시작 - 절전 냉난방기 OFF (21시)
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:10] 검사 시작 - 절전 냉난방기 OFF (24시)
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:11] 검사 시작 - 열린동-주민소통라운지 방송장비 켜기
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:11] SKIP 요일 불일치 (월 not in ['목', '금'])
+[[2026-07-06 20:31:25]_bio_alarm.py] [TASK:12] 검사 시작 - 공용부 냉난방기 전원 끄기(미화여사님 청소 중 켜둠)
+[[2026-07-06 20:32:11]_bio_alarm.py] [CHECK] 분 검사 시작: 20:32
+[[2026-07-06 20:32:11]_bio_alarm.py] [DATE] today=2026/07/06, yesterday=2026/07/05, weekday=월
+[[2026-07-06 20:32:11]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[[2026-07-06 20:32:11]_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[[2026-07-06 20:32:11]_bio_alarm.py] [POSITION] 야간 위치 발견: 지원동
+[[2026-07-06 20:32:11]_bio_alarm.py] [POSITION] 위치 없음
+[[2026-07-06 20:32:11]_bio_alarm.py] [STATUS] today_type=야간, yesterday_type=휴무, pos_today=지원동, pos_yesterday=None, weekend=False, holiday=False
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK] 총 task 수: 14
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20260706 > 20260519)
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:1] 검사 시작 - 환풍기 및 냉난방기 OFF (저녁)
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:2] 검사 시작 - 전등 OFF
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 OFF
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:8] 검사 시작 - 절전 냉난방기 OFF (18시)
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:9] 검사 시작 - 절전 냉난방기 OFF (21시)
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:10] 검사 시작 - 절전 냉난방기 OFF (24시)
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:11] 검사 시작 - 열린동-주민소통라운지 방송장비 켜기
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:11] SKIP 요일 불일치 (월 not in ['목', '금'])
+[[2026-07-06 20:32:11]_bio_alarm.py] [TASK:12] 검사 시작 - 공용부 냉난방기 전원 끄기(미화여사님 청소 중 켜둠)
