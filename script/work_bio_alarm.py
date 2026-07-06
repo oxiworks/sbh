@@ -67,7 +67,7 @@ if not os.path.exists(LOG_DIR):
 # 3. 팀별 맞춤 파일 및 로그 자동 바인딩
 JSON_CACHE_FILE = os.path.join(DATA_DIR, f"schedule_2026_{TEAM_NAME}.json")
 TASK_FILE = os.path.join(DATA_DIR, f"{TEAM_NAME}_task.json")
-LOG_FILE = os.path.join(LOG_DIR, f"schedule_alarm.log")
+LOG_FILE = os.path.join(LOG_DIR, f"mission_alarm.log")
 
 # 4. NTFY 채널 설정
 NTFY_WORK_URL = "https://ntfy.sh/sbhmission"  # 기존 알림 대상 채널 유지

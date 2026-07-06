@@ -1339,3 +1339,621 @@ FileNotFoundError: 필수 엑셀 파일이 존재하지 않습니다: /home/oxis
 2026-07-02 13:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
 2026-07-02 13:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
 2026-07-02 13:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 14:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 14:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 14:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 14:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 14:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 14:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 15:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 15:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 15:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 15:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 15:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 15:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 16:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 16:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 16:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 16:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 16:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 16:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 17:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 17:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 17:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 17:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 17:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 17:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 18:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 18:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 18:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 18:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 18:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 18:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 19:11:05 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 19:11:05 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 19:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 19:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 19:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 19:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 20:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 20:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 20:11:03 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 20:11:03 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 20:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 20:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 21:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 21:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 21:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 21:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 21:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 21:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 22:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 22:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 22:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 22:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 22:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 22:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-02 23:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-02 23:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-02 23:11:03 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-02 23:11:03 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-02 23:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-02 23:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 00:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 00:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 00:11:03 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 00:11:03 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 00:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 00:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 01:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 01:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 01:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 01:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 01:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 01:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 02:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 02:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 02:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 02:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 02:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 02:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 03:11:06 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 03:11:06 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 03:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 03:11:08 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 03:11:09 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 03:11:09 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 04:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 04:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 04:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 04:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 04:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 04:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 05:11:06 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 05:11:06 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 05:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 05:11:08 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 05:11:10 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 05:11:10 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 06:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 06:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 06:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 06:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 06:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 06:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 07:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 07:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 07:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 07:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 07:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 07:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 08:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 08:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 08:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 08:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 08:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 08:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 09:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 09:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 09:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 09:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 09:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 09:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 10:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 10:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 10:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 10:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 10:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 10:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 11:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 11:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 11:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 11:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 11:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 11:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 12:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 12:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 12:11:03 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 12:11:03 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 12:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 12:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 13:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 13:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 13:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 13:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 13:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 13:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 14:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 14:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 14:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 14:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 14:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 14:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 15:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 15:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 15:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 15:11:06 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 15:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 15:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 16:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 16:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 16:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 16:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 16:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 16:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 17:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 17:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 17:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 17:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 17:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 17:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 18:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 18:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 18:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 18:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 18:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 18:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 19:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 19:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 19:11:03 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 19:11:03 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 19:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 19:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 20:11:05 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 20:11:05 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 20:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 20:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 20:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 20:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 21:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 21:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 21:11:03 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 21:11:03 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 21:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 21:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 22:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 22:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 22:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 22:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 22:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 22:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-03 23:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-03 23:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-03 23:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-03 23:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-03 23:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-03 23:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 00:11:05 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 00:11:05 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 00:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 00:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 00:11:09 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 00:11:09 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 01:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 01:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 01:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 01:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 01:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 01:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 02:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 02:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 02:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 02:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 02:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 02:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 03:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 03:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 03:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 03:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 03:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 03:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 04:11:06 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 04:11:06 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 04:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 04:11:08 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 04:11:10 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 04:11:10 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 05:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 05:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 05:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 05:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 05:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 05:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 06:11:07 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 06:11:07 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 06:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 06:11:08 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 06:11:10 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 06:11:10 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 07:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 07:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 07:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 07:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 07:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 07:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 08:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 08:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 08:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 08:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 08:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 08:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 09:11:10 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 09:11:10 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 09:11:12 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 09:11:12 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 09:11:14 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 09:11:14 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 10:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 10:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 10:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 10:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 10:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 10:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 11:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 11:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 11:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 11:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 11:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 11:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 12:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 12:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 12:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 12:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 12:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 12:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 13:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 13:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 13:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 13:11:06 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 13:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 13:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 14:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 14:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 14:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 14:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 14:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 14:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 15:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 15:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 15:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 15:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 15:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 15:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 16:11:05 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 16:11:05 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 16:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 16:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 16:11:09 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 16:11:09 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 17:11:05 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 17:11:05 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 17:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 17:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 17:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 17:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 18:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 18:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 18:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 18:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 18:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 18:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 19:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 19:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 19:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 19:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 19:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 19:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 20:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 20:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 20:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 20:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 20:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 20:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 21:11:05 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 21:11:05 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 21:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 21:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 21:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 21:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 22:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 22:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 22:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 22:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 22:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 22:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-04 23:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-04 23:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-04 23:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-04 23:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-04 23:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-04 23:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 00:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 00:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 00:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 00:11:06 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 00:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 00:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 01:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 01:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 01:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 01:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 01:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 01:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 02:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 02:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 02:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 02:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 02:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 02:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 03:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 03:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 03:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 03:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 03:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 03:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 04:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 04:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 04:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 04:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 04:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 04:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 05:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 05:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 05:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 05:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 05:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 05:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 06:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 06:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 06:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 06:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 06:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 06:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 07:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 07:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 07:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 07:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 07:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 07:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 08:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 08:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 08:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 08:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 08:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 08:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 09:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 09:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 09:11:03 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 09:11:03 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 09:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 09:11:04 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 10:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 10:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 10:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 10:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 10:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 10:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 11:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 11:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 11:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 11:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 11:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 11:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 12:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 12:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 12:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 12:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 12:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 12:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 13:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 13:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 13:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 13:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 13:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 13:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 14:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 14:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 14:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 14:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 14:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 14:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 15:11:05 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 15:11:05 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 15:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 15:11:06 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 15:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 15:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 16:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 16:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 16:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 16:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 16:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 16:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 17:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 17:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 17:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 17:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 17:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 17:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 18:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 18:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 18:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 18:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 18:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 18:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 19:11:05 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 19:11:05 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 19:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 19:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 19:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 19:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 20:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 20:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 20:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 20:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 20:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 20:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 21:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 21:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 21:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 21:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 21:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 21:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 22:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 22:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 22:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 22:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 22:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 22:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-05 23:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-05 23:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-05 23:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-05 23:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-05 23:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-05 23:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 00:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 00:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 00:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 00:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 00:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 00:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 01:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 01:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 01:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 01:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 01:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 01:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 02:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 02:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 02:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 02:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 02:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 02:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 03:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 03:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 03:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 03:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 03:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 03:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 04:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 04:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 04:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 04:11:06 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 04:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 04:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 05:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 05:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 05:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 05:11:06 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 05:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 05:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 06:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 06:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 06:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 06:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 06:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 06:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 07:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 07:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 07:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 07:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 07:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 07:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 08:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 08:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 08:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 08:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 08:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 08:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 09:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 09:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 09:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 09:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 09:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 09:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 10:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 10:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 10:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 10:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 10:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 10:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 11:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 11:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 11:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 11:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 11:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 11:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 12:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 12:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 12:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 12:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 12:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 12:11:07 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 13:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 13:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 13:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 13:11:05 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 13:11:06 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 13:11:06 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 14:11:05 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 14:11:05 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 14:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 14:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 14:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 14:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 15:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 15:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 15:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 15:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 15:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 15:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 16:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 16:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 16:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 16:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 16:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 16:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 17:11:03 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 17:11:03 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 17:11:04 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 17:11:04 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 17:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 17:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 18:11:06 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 18:11:06 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 18:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 18:11:08 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 18:11:09 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 18:11:09 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 19:11:04 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 19:11:04 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 19:11:07 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 19:11:07 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 19:11:08 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 19:11:08 [INFO] ================ 시간표 캐시 업데이트 완료 ================
+2026-07-06 20:11:02 [INFO] ================ 시간표 캐시 업데이트 시작 ================
+2026-07-06 20:11:02 [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+2026-07-06 20:11:03 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 366일치 완료)
+2026-07-06 20:11:03 [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+2026-07-06 20:11:05 [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 366일치 완료)
+2026-07-06 20:11:05 [INFO] ================ 시간표 캐시 업데이트 완료 ================

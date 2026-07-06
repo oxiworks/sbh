@@ -210,21 +210,29 @@ def process_schedule(target_day, target_hour, is_test=False):
         hostname = get_hostname()
 
 
+
+        # 용역원실 근무자 이름 추출
+        staffroom_worker = day_data.get('staffroom', '').strip()
+
+        # 각 위치별 근무자가 용역원실 근무자와 일치하면 이름 뒤에 (용) 추가하는 헬퍼 함수
+        def check_sr(worker_name):
+            if not worker_name or worker_name == '-':
+                return '-'
+            return f"{worker_name}(용)" if worker_name == staffroom_worker else worker_name
+
         # 공백 가독성을 고려한 정렬 유지
         message_body = (
             f"[오늘의_근무 {date_display} - {work_type}]\n"
-            f"▸ 산업지원동 : {workers.get('지원동', '-')}\n"
-            f"▸ 글로벌센터 : {workers.get('글로벌', '-')}\n"
-            f"▸ 외      곽1 : {workers.get('외곽1', '-')}\n"
-            f"▸ 외      곽2 : {workers.get('외곽2', '-')}\n\n"
-            f"-------------------------\n"
-            f"🏠 용역원실   : {day_data.get('staffroom', '-')}\n"
-            f"-------------------------\n\n"
+            f"▸ 산업지원동 : {check_sr(workers.get('지원동', '-'))}\n"
+            f"▸ 글로벌센터 : {check_sr(workers.get('글로벌', '-'))}\n"
+            f"▸ 외      곽1 : {check_sr(workers.get('외곽1', '-'))}\n"
+            f"▸ 외      곽2 : {check_sr(workers.get('외곽2', '-'))}\n\n"
             f"🔗 시간표 확인\n"
             f"https://{TEAM_NAME}.oxisnail.top\n"
             f"https://sbh.oxisnail.top/{TEAM_NAME}/\n\n"
             f"From_{hostname}"
         )
+
 
         log_message(f"[BUILD MESSAGE]\n{message_body}\n")
 

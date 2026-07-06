@@ -47,6 +47,8 @@ import json
 import requests
 import socket
 import base64
+import subprocess
+
 
 # ==============================================================================
 # CONFIGURATION PART (경로 자동화 및 환경 설정)
@@ -208,27 +210,74 @@ def process_schedule(target_day, target_hour, is_test=False):
         hostname = get_hostname()
 
 
+
+        # 용역원실 근무자 이름 추출
+        staffroom_worker = day_data.get('staffroom', '').strip()
+
+        # 각 위치별 근무자가 용역원실 근무자와 일치하면 이름 뒤에 (용) 추가하는 헬퍼 함수
+        def check_sr(worker_name):
+            if not worker_name or worker_name == '-':
+                return '-'
+            return f"{worker_name}(용)" if worker_name == staffroom_worker else worker_name
+
         # 공백 가독성을 고려한 정렬 유지
         message_body = (
             f"[오늘의_근무 {date_display} - {work_type}]\n"
-            f"▸ 산업지원동 : {workers.get('지원동', '-')}\n"
-            f"▸ 글로벌센터 : {workers.get('글로벌', '-')}\n"
-            f"▸ 외      곽1 : {workers.get('외곽1', '-')}\n"
-            f"▸ 외      곽2 : {workers.get('외곽2', '-')}\n\n"
-            f"-------------------------\n"
-            f"🏠 용역원실   : {day_data.get('staffroom', '-')}\n"
-            f"-------------------------\n\n"
+            f"▸ 산업지원동 : {check_sr(workers.get('지원동', '-'))}\n"
+            f"▸ 글로벌센터 : {check_sr(workers.get('글로벌', '-'))}\n"
+            f"▸ 외      곽1 : {check_sr(workers.get('외곽1', '-'))}\n"
+            f"▸ 외      곽2 : {check_sr(workers.get('외곽2', '-'))}\n\n"
             f"🔗 시간표 확인\n"
             f"https://{TEAM_NAME}.oxisnail.top\n"
             f"https://sbh.oxisnail.top/{TEAM_NAME}/\n\n"
             f"From_{hostname}"
         )
 
+
         log_message(f"[BUILD MESSAGE]\n{message_body}\n")
 
+        # 부가 스크립트 체인 실행 먼저 메시지 전송(앱상에, 스케줄이 마지막에 떠야 함)
+        trigger_sub_scripts(is_test)
+        
+        
         # 전송 목적지 설정 및 발송
         target_url = NTFY_TEST_URL if is_test else NTFY_WORK_URL
         send_ntfy_message(target_url, message_body)
+
+
+def trigger_sub_scripts(is_test=False):
+    """알림 발송 후 추가로 실행할 외부 부가 스크립트 목록 제어 센터"""
+    try:
+        log_message("▶ [Chain] 후속 부가 스크립트 실행 트리거")
+        
+        script_pipeline = [
+            "move_alarm.py",  # aaa.py에서 실제 이름으로 매핑
+        ]
+        
+        for script_name in script_pipeline:
+            script_path = os.path.join(BASE_DIR, script_name)
+            
+            if not os.path.exists(script_path):
+                log_message(f"  [⚠️ WARNING] 후속 스크립트 누락으로 건너뜀: {script_name}")
+                continue
+                
+            try:
+                log_message(f"  [EXECUTE] {script_name} 스크립트 구동 시작...")
+                
+                # 🌟 [일관성 유지] 기본 실행 명령어를 만들고, 테스트 모드면 뒤에 인자를 추가합니다.
+                cmd = [sys.executable, script_path]
+                if is_test:
+                    cmd.append("test")
+                
+                subprocess.run(cmd, check=True)
+                
+                log_message(f"  [SUCCESS] {script_name} 백그라운드 호출 완료")
+            except Exception as e:
+                log_message(f"  [❌ ERROR] {script_name} 실행 중 실패: {str(e)}")
+
+    except Exception as fatal_e:
+        log_message(f"  [❌ FATAL-CHAIN] 트리거 함수 자체 오류 발생 (패스함): {str(fatal_e)}")
+        
 
 def run_daemon():
     """1분 단위 상시 대몬 스캐너 백그라운드 코어"""
