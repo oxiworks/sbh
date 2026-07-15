@@ -251,7 +251,7 @@ def trigger_sub_scripts(is_test=False):
         log_message("▶ [Chain] 후속 부가 스크립트 실행 트리거")
         
         script_pipeline = [
-            "move_alarm.py",  # aaa.py에서 실제 이름으로 매핑
+        #    "move_alarm.py",  # aaa.py에서 실제 이름으로 매핑
         ]
         
         for script_name in script_pipeline:
