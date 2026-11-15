@@ -61,10 +61,14 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 LOG_DIR = os.path.join(BASE_DIR, 'logs')
 
+# 현재 연도를 자동으로 가져옴 (상단에 정의되어 있지 않다면 추가 필요)
+CURRENT_YEAR = datetime.datetime.now().strftime("%Y")
+
 # 3. 팀별 맞춤 파일 및 로그 자동 바인딩
-# (예: /home/oxisnail/script/data/schedule_2026_bio.json)
-JSON_CACHE_FILE = os.path.join(DATA_DIR, f"schedule_2026_{TEAM_NAME}.json")
-LOG_FILE = os.path.join(LOG_DIR, f"schedule_alarm.log")
+# (예: /home/oxisnail/script/data/schedule_{CURRENT_YEAR}_bio.json)
+JSON_CACHE_FILE = os.path.join(DATA_DIR, f"schedule_{CURRENT_YEAR}_{TEAM_NAME}.json")
+LOG_FILE = os.path.join(LOG_DIR, f"schedule_{TEAM_NAME}_alarm.log")
+
 
 # 4. 업무별 알림 발송 시간 설정 (HH:MM 형식, 24시간제)
 DAY_WORK_ALERT_TIME = "07:30"     # 주간 / 당직 근무 시 알림 시간
@@ -83,16 +87,23 @@ def get_hostname():
     except:
         return "unknown"
 
+
+SCRIPT_NAME = os.path.basename(__file__)
+
 def log_message(msg):
-    """타임스탬프와 함께 로그 파일에 기록"""
-    timestamp = datetime.datetime.now().strftime("[%Y-%m-%d %H:%M:%S]")
-    log_line = f"[{timestamp}_{TEAM_NAME}_alarm.py] {msg}"
+    """타임스탬프와 실제 스크립트명을 함께 로그에 기록"""
+    timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    log_line = f"[{timestamp}] [{SCRIPT_NAME}] {msg}"
+
     print(log_line)
+
     try:
+        os.makedirs(LOG_DIR, exist_ok=True)
         with open(LOG_FILE, "a", encoding="utf-8") as f:
             f.write(log_line + "\n")
-    except:
+    except Exception:
         pass
+
 
 def send_system_error_ntfy(title, error_msg):
     """스크립트 장애 발생 시 oxinotify 채널로 장치 호스트네임을 포함하여 즉시 발송"""
@@ -152,97 +163,193 @@ def make_weekday_str(date_str, weekday_val):
     except:
         return date_str
 
-def process_schedule(target_day, target_hour, is_test=False):
-    """새로운 JSON 파일을 열어 스케줄 및 타임라인 조건 판별 후 알림 메시지 빌드"""
-    
-    # 1. JSON 파일 존재 유무 검증
+
+
+
+
+def process_schedule(target_day, is_test=False, alert_time=None):
+    """스케줄 JSON을 읽어 대상 날짜의 근무 데이터를 확인하고 알림 발송"""
+
+    # ==========================================================
+    # 1. JSON 파일 존재 여부 확인
+    # ==========================================================
     if not os.path.exists(JSON_CACHE_FILE):
         err = f"스케줄 JSON 캐시 파일이 존재하지 않습니다: {JSON_CACHE_FILE}"
         log_message(err)
-        send_system_error_ntfy("⚠️ [Alarm 데몬] JSON 파일 누락", err)
+        send_system_error_ntfy("⚠️ [Schedule] JSON 파일 누락", err)
         return
 
-    # 2. JSON 로드 및 파싱 처리
+    # ==========================================================
+    # 2. JSON 로드
+    # ==========================================================
     try:
         with open(JSON_CACHE_FILE, "r", encoding="utf-8") as f:
             schedule_data = json.load(f)
+
     except Exception as e:
         err = f"JSON 데이터 파싱에 실패했습니다: {str(e)}"
         log_message(err)
-        send_system_error_ntfy("⚠️ [Alarm 데몬] JSON 파싱 에러", err)
+        send_system_error_ntfy("⚠️ [Schedule] JSON 파싱 에러", err)
         return
 
-    # 3. 당일 데이터 추출
+    # ==========================================================
+    # 3. 대상 날짜 확인
+    # ==========================================================
     if target_day not in schedule_data:
-        log_message(f"[검색결과] {target_day} 날짜에 해당하는 스케줄 데이터가 JSON에 없습니다.")
+        log_message(
+            f"[검색결과] {target_day} 날짜에 해당하는 "
+            f"스케줄 데이터가 JSON에 없습니다."
+        )
         return
 
     day_data = schedule_data[target_day]
+
     work_type = day_data.get("work_type", "").strip()
     weekday = day_data.get("weekday", "")
 
-    log_message(f"[검색결과] 대상날짜: {target_day} / 시간대: {target_hour}시 / 근무형태: {work_type}")
+    log_message(
+        f"[검색결과] 대상날짜: {target_day} / "
+        f"근무형태: {work_type}"
+    )
 
-    # 비번 및 휴무 조건 필터링
-    if work_type in ["비번", "휴무", "-", ""]:
-        log_message(f"- 금일 근무 형태가 '{work_type}'이므로 메시지 전송을 건너뜁니다.")
-        return
-
-    # 4. 시간대 및 근무 매칭 판별 엔진
-    send_flag = False
-    if not is_test:
-        if target_hour in ["07", "08"] and work_type in ["당직", "주간"]:
-            send_flag = True
-        elif target_hour in ["16", "17"] and work_type == "야간":
-            send_flag = True
-    else:
-        send_flag = True
-        log_message("- [TEST MODE] 시간 조건 검사를 강제 통과합니다.")
-
-    # 5. 매칭 성공 시 동적 텍스트 메시지 조합 및 발송
-    if send_flag:
-        # 근무 형태에 따른 근무자 딕셔너리 타겟팅 선택 (주간/당직이면 day_workers, 야간이면 night_workers)
-        worker_key = "night_workers" if work_type in ["야간", "당직"] else "day_workers"
-        workers = day_data.get(worker_key, {})
-
-        # 일자 표기 변환 (예: 12/29(화))
-        date_display = make_weekday_str(target_day, weekday)
-        hostname = get_hostname()
-
-
-
-        # 용역원실 근무자 이름 추출
-        staffroom_worker = day_data.get('staffroom', '').strip()
-
-        # 각 위치별 근무자가 용역원실 근무자와 일치하면 이름 뒤에 (용) 추가하는 헬퍼 함수
-        def check_sr(worker_name):
-            if not worker_name or worker_name == '-':
-                return '-'
-            return f"{worker_name}(용)" if worker_name == staffroom_worker else worker_name
-
-        # 공백 가독성을 고려한 정렬 유지
-        message_body = (
-            f"[오늘의_근무 {date_display} - {work_type}]\n"
-            f"▸ 산업지원동 : {check_sr(workers.get('지원동', '-'))}\n"
-            f"▸ 글로벌센터 : {check_sr(workers.get('글로벌', '-'))}\n"
-            f"▸ 외      곽1 : {check_sr(workers.get('외곽1', '-'))}\n"
-            f"▸ 외      곽2 : {check_sr(workers.get('외곽2', '-'))}\n\n"
-            f"🔗 시간표 확인\n"
-            f"https://{TEAM_NAME}.oxisnail.top\n"
-            f"https://sbh.oxisnail.top/{TEAM_NAME}/\n\n"
-            f"From_{hostname}"
+    # ==========================================================
+    # 4. TEST MODE / DAEMON MODE 분기
+    #
+    # TEST MODE:
+    #   - 근무형태 검사 안 함
+    #   - 알림시간 검사 안 함
+    #   - 비번/휴무도 확인 가능
+    #
+    # DAEMON MODE:
+    #   - 비번/휴무 제외
+    #   - 근무형태에 따른 알림시간 검사
+    # ==========================================================
+    if is_test:
+        log_message(
+            f"[TEST] 근무형태 '{work_type}'와 관계없이 "
+            f"{target_day} 날짜의 근무 데이터를 확인합니다."
         )
 
+    else:
+        # ------------------------------------------------------
+        # 실제 데몬 모드: 비번 / 휴무 필터
+        # ------------------------------------------------------
+        if work_type in ["비번", "휴무", "-", ""]:
+            log_message(
+                f"- 금일 근무 형태가 '{work_type}'이므로 "
+                f"메시지 전송을 건너뜁니다."
+            )
+            return
 
-        log_message(f"[BUILD MESSAGE]\n{message_body}\n")
+        # ------------------------------------------------------
+        # 실제 데몬 모드: 근무형태별 발송시간 결정
+        # ------------------------------------------------------
+        if work_type in ["주간", "당직"]:
+            expected_alert_time = DAY_WORK_ALERT_TIME
 
-        # 부가 스크립트 체인 실행 먼저 메시지 전송(앱상에, 스케줄이 마지막에 떠야 함)
-        trigger_sub_scripts(is_test)
-        
-        
-        # 전송 목적지 설정 및 발송
-        target_url = NTFY_TEST_URL if is_test else NTFY_WORK_URL
-        send_ntfy_message(target_url, message_body)
+        elif work_type == "야간":
+            expected_alert_time = NIGHT_WORK_ALERT_TIME
+
+        else:
+            log_message(
+                f"- 알 수 없는 근무형태 '{work_type}'이므로 "
+                f"전송하지 않습니다."
+            )
+            return
+
+        # ------------------------------------------------------
+        # 실제 데몬 모드: 현재 시간이 발송시간인지 확인
+        # ------------------------------------------------------
+        if alert_time != expected_alert_time:
+            log_message(
+                f"- 근무형태 '{work_type}'의 알림시간은 "
+                f"{expected_alert_time}이므로 "
+                f"현재 {alert_time}에는 전송하지 않습니다."
+            )
+            return
+
+    # ==========================================================
+    # 5. 근무자 데이터 선택
+    #
+    # 야간 / 당직 → night_workers
+    # 주간        → day_workers
+    #
+    # TEST MODE에서는 work_type이 비번이어도 데이터가 있으면
+    # 해당 구조에 맞춰 확인한다.
+    # ==========================================================
+    worker_key = (
+        "night_workers"
+        if work_type in ["야간", "당직"]
+        else "day_workers"
+    )
+
+    workers = day_data.get(worker_key, {})
+
+    # ==========================================================
+    # 6. 날짜 표시
+    # ==========================================================
+    date_display = make_weekday_str(target_day, weekday)
+    hostname = get_hostname()
+
+    # ==========================================================
+    # 7. 용역원실 근무자 표시
+    # ==========================================================
+    staffroom_worker = day_data.get("staffroom", "").strip()
+
+    def check_sr(worker_name):
+        if not worker_name or worker_name == "-":
+            return "-"
+
+        return (
+            f"{worker_name}(용)"
+            if worker_name == staffroom_worker
+            else worker_name
+        )
+
+    # ==========================================================
+    # 8. 메시지 생성
+    # ==========================================================
+    message_body = (
+        f"[오늘의_근무 {date_display} - {work_type}]\n"
+        f"▸ 산업지원동 : {check_sr(workers.get('지원동', '-'))}\n"
+        f"▸ 글로벌센터 : {check_sr(workers.get('글로벌', '-'))}\n"
+        f"▸ 외      곽1 : {check_sr(workers.get('외곽1', '-'))}\n"
+        f"▸ 외      곽2 : {check_sr(workers.get('외곽2', '-'))}\n\n"
+        f"🔗 시간표 확인\n"
+        f"https://{TEAM_NAME}.oxisnail.top\n"
+        f"https://sbh.oxisnail.top/{TEAM_NAME}/\n\n"
+        f"From_{hostname}"
+    )
+
+    # ==========================================================
+    # 9. 메시지 로그
+    # ==========================================================
+    log_message(
+        f"[BUILD MESSAGE]\n{message_body}\n"
+    )
+
+    # ==========================================================
+    # 10. 후속 스크립트 실행
+    # ==========================================================
+    trigger_sub_scripts(is_test)
+
+    # ==========================================================
+    # 11. NTFY 발송
+    # ==========================================================
+    target_url = NTFY_TEST_URL if is_test else NTFY_WORK_URL
+
+    send_ntfy_message(
+        target_url,
+        message_body
+    )
+
+
+
+
+
+
+
+
 
 
 def trigger_sub_scripts(is_test=False):
@@ -279,50 +386,84 @@ def trigger_sub_scripts(is_test=False):
         log_message(f"  [❌ FATAL-CHAIN] 트리거 함수 자체 오류 발생 (패스함): {str(fatal_e)}")
         
 
+
+
+
 def run_daemon():
-    """1분 단위 상시 대몬 스캐너 백그라운드 코어"""
-    log_message("### 스크립트 실시간 서비스 데몬 기동 (JSON 캐시 스캔 모드) ###")
-    
-    last_checked_minute = ""
+    """07:30 / 16:30 알림 시간에만 실제 작업 수행"""
+    log_message("### 스크립트 실시간 서비스 데몬 기동 ###")
+
+    last_checked_date = {
+        DAY_WORK_ALERT_TIME: "",
+        NIGHT_WORK_ALERT_TIME: ""
+    }
 
     while True:
         try:
             now = datetime.datetime.now()
             current_minute_str = now.strftime("%H:%M")
 
-            # 중복 실행 방지 가드
-            if current_minute_str != last_checked_minute:
-                # 지정된 발송 골든 타임인 경우에만 핸들링
-                if current_minute_str in [DAY_WORK_ALERT_TIME, NIGHT_WORK_ALERT_TIME]:
-                    last_checked_minute = current_minute_str
-                    
-                    now_day = now.strftime("%Y/%m/%d")
-                    now_hour = now.strftime("%H")
-                    
-                    log_message(f"[⏱️ MATCH TIME] 알림 시간 감지 -> {now_day} {current_minute_str}")
-                    process_schedule(now_day, now_hour, is_test=False)
-            
-            # 10초 간격 유휴 대기 루프
-            time.sleep(10)
+            # ==========================================================
+            # 알림 시간이 아니면 아무 작업도 하지 않음
+            # 로그도 남기지 않음
+            # ==========================================================
+            if current_minute_str not in [
+                DAY_WORK_ALERT_TIME,
+                NIGHT_WORK_ALERT_TIME
+            ]:
+                time.sleep(30)
+                continue
+
+            now_day = now.strftime("%Y/%m/%d")
+
+            # ==========================================================
+            # 같은 날짜 / 같은 시간 중복 실행 방지
+            # ==========================================================
+            if last_checked_date[current_minute_str] == now_day:
+                time.sleep(30)
+                continue
+
+            last_checked_date[current_minute_str] = now_day
+
+            # ==========================================================
+            # 실제 작업
+            # ==========================================================
+            log_message(
+                f"[⏱️ ALARM TIME] {now_day} {current_minute_str}"
+            )
+
+            process_schedule(
+                now_day,
+                is_test=False,
+                alert_time=current_minute_str
+            )
+
+            time.sleep(30)
 
         except Exception as e:
             err = f"데몬 메인 루프 내부 치명적 예외 발생: {str(e)}"
             log_message(err)
-            send_system_error_ntfy("🚨 [Alarm 데몬] 루프 크래시", err)
+            send_system_error_ntfy(
+                "🚨 [Alarm 데몬] 루프 크래시",
+                err
+            )
             time.sleep(30)
+
+
+
 
 if __name__ == "__main__":
     # 파라미터 기반 동적 CLI 실행 스펙 분기 조율
     if len(sys.argv) > 1:
         input_date = sys.argv[1]
-        input_hour = sys.argv[2] if len(sys.argv) > 2 else "07"
-        
+
         log_message("==================================================")
-        log_message(f"🎯 [수동 검증 모드] 파라미터가 감지되었습니다.")
-        log_message(f"🎯 대상 날짜: {input_date} / 대상 시간 대역: {input_hour}시")
+        log_message("🎯 [수동 검증 모드] 대상 날짜 데이터 확인")
+        log_message(f"🎯 대상 날짜: {input_date}")
+        log_message("🎯 근무형태 및 시간 조건은 검사하지 않습니다.")
         log_message("==================================================")
-        
-        process_schedule(input_date, input_hour, is_test=True)
+
+        process_schedule(input_date, is_test=True)
     else:
         try:
             run_daemon()

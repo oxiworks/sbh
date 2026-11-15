@@ -35,27 +35,43 @@ def get_hostname():
     except Exception:
         return "unknown"
 
+
+
 def setup_logger():
     """로그 디렉터리를 자동 생성하고 로거 설정"""
-    if not os.path.exists(LOG_DIR):
-        os.makedirs(LOG_DIR)
+    os.makedirs(LOG_DIR, exist_ok=True)
 
     log_file_path = os.path.join(LOG_DIR, 'move_alarm.log')
+
     logger = logging.getLogger("MoveAlarmLogger")
     logger.setLevel(logging.INFO)
 
-    formatter = logging.Formatter('%(asctime)s [%(levelname)s] %(message)s', datefmt='%Y-%m-%d %H:%M:%S')
+    # 중복 핸들러 방지
+    if logger.handlers:
+        return logger
 
-    if not logger.handlers:
-        file_handler = logging.FileHandler(log_file_path, encoding='utf-8')
-        file_handler.setFormatter(formatter)
-        logger.addHandler(file_handler)
+    formatter = logging.Formatter(
+        '[%(asctime)s] [move_alarm.py] %(message)s',
+        datefmt='%Y-%m-%d %H:%M:%S'
+    )
 
-        console_handler = logging.StreamHandler()
-        console_handler.setFormatter(formatter)
-        logger.addHandler(console_handler)
+    # 파일 로그
+    file_handler = logging.FileHandler(
+        log_file_path,
+        encoding='utf-8'
+    )
+    file_handler.setFormatter(formatter)
+    logger.addHandler(file_handler)
+
+    # 콘솔 로그
+    console_handler = logging.StreamHandler()
+    console_handler.setFormatter(formatter)
+    logger.addHandler(console_handler)
 
     return logger
+
+
+
 
 def send_system_error_ntfy(title, error_msg, logger):
     """스크립트 내부 장애 발생 시 oxinotify 채널로 실시간 알림 통보"""
@@ -75,7 +91,7 @@ def send_system_error_ntfy(title, error_msg, logger):
         requests.post(NTFY_SYSTEM_URL, data=payload.encode('utf-8'), headers=headers, timeout=10)
         logger.info("[알림] 시스템 에러 알림 ntfy 전송 완료")
     except Exception as ntfy_err:
-        logger.error(f"[알림] 시스템 에러 알ify 전송 실패: {ntfy_err}")
+        logger.error(f"[알림] 시스템 에러 알림 ntfy 전송 실패: {ntfy_err}")
 
 def get_number_emoji(num):
     """숫자를 기존 스크립트 스타일의 이모지 번호로 변환"""
@@ -183,7 +199,8 @@ def fetch_and_parse_schedule(logger, today_key, tomorrow_key):
 
 def main():
     logger = setup_logger()
-    logger.info("================ 이사 일정 추출 및 NTFY 알림 전송 시작 ================")
+    logger.info("========== 이사 일정 추출 및 NTFY 알림 시작 ==========")
+
 
     # 1. 날짜 데이터 셋업
     now = datetime.now()
@@ -244,7 +261,8 @@ def main():
     except Exception as ntfy_api_err:
         logger.error(f"NTFY 서버 네트워크 API 전송 오류: {ntfy_api_err}")
 
-    logger.info("================ 이사 일정 추출 및 NTFY 알림 전송 종료 ================")
+    logger.info("========== 이사 일정 추출 및 NTFY 알림 종료 ==========")
+
 
 if __name__ == "__main__":
 # 🌟 [단순한 전환] 메인 스크립트가 뒤에 'test'를 붙여서 깨웠다면, 테스트 채널로 주소를 덮어씁니다.

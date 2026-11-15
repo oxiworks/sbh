@@ -64,10 +64,16 @@ if not os.path.exists(LOG_DIR):
     except:
         pass
 
+
+# 현재 연도를 자동으로 가져옴 (상단에 정의되어 있지 않다면 추가 필요)
+CURRENT_YEAR = datetime.datetime.now().strftime("%Y")
+
 # 3. 팀별 맞춤 파일 및 로그 자동 바인딩
-JSON_CACHE_FILE = os.path.join(DATA_DIR, f"schedule_2026_{TEAM_NAME}.json")
+JSON_CACHE_FILE = os.path.join(DATA_DIR, f"schedule_{CURRENT_YEAR}_{TEAM_NAME}.json")
 TASK_FILE = os.path.join(DATA_DIR, f"{TEAM_NAME}_task.json")
-LOG_FILE = os.path.join(LOG_DIR, f"mission_alarm.log")
+LOG_FILE = os.path.join(LOG_DIR, f"work_{TEAM_NAME}_alarm.log")
+
+
 
 # 4. NTFY 채널 설정
 NTFY_WORK_URL = "https://ntfy.sh/sbhmission"  # 기존 알림 대상 채널 유지
@@ -82,16 +88,22 @@ def get_hostname():
     except:
         return "unknown"
 
+
 def log_message(msg):
-    """타임스탬프와 함께 로그 파일에 기록"""
-    timestamp = datetime.datetime.now().strftime("[%Y-%m-%d %H:%M:%S]")
-    log_line = f"[{timestamp}_{TEAM_NAME}_alarm.py] {msg}"
+    """타임스탬프와 실제 스크립트명을 함께 로그에 기록"""
+    timestamp = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    script_name = os.path.basename(__file__)
+    log_line = f"[{timestamp}] [{script_name}] {msg}"
+
     print(log_line)
+
     try:
         with open(LOG_FILE, "a", encoding="utf-8") as f:
             f.write(log_line + "\n")
     except:
         pass
+
+
 
 def send_system_error_ntfy(title, error_msg):
     """스크립트 장애 발생 시 oxinotify 채널로 장애 통보"""

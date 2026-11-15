@@ -1,7 +1,9 @@
 import base64
 import os
+import sys
 import json
 import logging
+import datetime
 import socket  # 호스트네임을 가져오기 위해 추가
 import pandas as pd
 import requests  # ntfy 전송을 위해 추가
@@ -14,10 +16,18 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 LOG_DIR = os.path.join(BASE_DIR, 'logs')
 
+# 🌟 1. 명령행 인자(sys.argv)로 연도를 입력받고, 없으면 현재 연도 사용
+# 사용 예: python schedule_json_gen.py 2025
+if len(sys.argv) > 1:
+    TARGET_YEAR = sys.argv[1]
+else:
+    TARGET_YEAR = datetime.datetime.now().strftime("%Y")
+
 SCHEDULE_FILES = [
-    "schedule_2026_bio.xlsm",
-    "schedule_2026_power.xlsm"
+    f"schedule_{TARGET_YEAR}_bio.xlsm",
+    f"schedule_{TARGET_YEAR}_power.xlsm"
 ]
+
 SCHEDULE_SHEET = 'cal1'
 
 # ntfy 설정
@@ -34,7 +44,11 @@ def setup_logger():
     logger = logging.getLogger("ScheduleLogger")
     logger.setLevel(logging.INFO)
 
-    formatter = logging.Formatter('%(asctime)s [%(levelname)s] %(message)s', datefmt='%Y-%m-%d %H:%M:%S')
+    formatter = logging.Formatter(
+    '[%(asctime)s] [%(filename)s] [%(levelname)s] %(message)s',
+    datefmt='%Y-%m-%d %H:%M:%S'
+)
+
 
     if not logger.handlers:
         file_handler = logging.FileHandler(log_file_path, encoding='utf-8')
@@ -48,7 +62,6 @@ def setup_logger():
     return logger
 
 
-import base64  # ◀ 최상단 import 모음에 추가해 주세요
 
 def send_ntfy_notification(title, message, logger):
     """ntfy.sh로 알림을 전송하는 함수 (Base64 헤더 안전화 버전)"""
@@ -78,6 +91,7 @@ def send_ntfy_notification(title, message, logger):
 
 def update_schedule_cache(logger):
     """근무 시간표 엑셀 파일들을 JSON으로 캐싱하는 함수"""
+    logger.info(f"[시간표] target year: {TARGET_YEAR} 기준 캐시 업데이트 시작")
     for file_name in SCHEDULE_FILES:
         file_path = os.path.join(DATA_DIR, file_name)
         base_name, _ = os.path.splitext(file_name)

@@ -61,10 +61,22 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 LOG_DIR = os.path.join(BASE_DIR, 'logs')
 
+# 현재 연도를 자동으로 가져옴 (상단에 정의되어 있지 않다면 추가 필요)
+CURRENT_YEAR = datetime.datetime.now().strftime("%Y")
+
 # 3. 팀별 맞춤 파일 및 로그 자동 바인딩
-# (예: /home/oxisnail/script/data/schedule_2026_bio.json)
-JSON_CACHE_FILE = os.path.join(DATA_DIR, f"schedule_2026_{TEAM_NAME}.json")
-LOG_FILE = os.path.join(LOG_DIR, f"schedule_alarm.log")
+# (예: /home/oxisnail/script/data/schedule_{CURRENT_YEAR}_bio.json)
+JSON_CACHE_FILE = os.path.join(DATA_DIR, f"schedule_{CURRENT_YEAR}_{TEAM_NAME}.json")
+LOG_FILE = os.path.join(LOG_DIR, "schedule_alarm.log")
+
+
+
+
+
+
+
+
+
 
 # 4. 업무별 알림 발송 시간 설정 (HH:MM 형식, 24시간제)
 DAY_WORK_ALERT_TIME = "07:30"     # 주간 / 당직 근무 시 알림 시간

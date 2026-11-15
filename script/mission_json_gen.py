@@ -15,9 +15,15 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, 'data')
 LOG_DIR = os.path.join(BASE_DIR, 'logs')
 
-# 1. 파일 설정
-MISSION_FILE = 'mission_2026_bio.xlsx'
-MISSION_JSON_OUT = 'mission_2026_bio.json'
+
+TEAM_NAME = "bio"
+
+# 현재 연도를 자동으로 가져옴 (예: 2026)
+CURRENT_YEAR = datetime.datetime.now().strftime("%Y")
+
+# 1. 파일 설정 (연도 및 팀명 자동 반영)
+MISSION_FILE = f'mission_{CURRENT_YEAR}_{TEAM_NAME}.xlsx'
+MISSION_JSON_OUT = f'mission_{CURRENT_YEAR}_{TEAM_NAME}.json'
 
 # 2. ntfy 실시간 알림 설정
 NTFY_URL = "https://ntfy.sh/oxinotify"
@@ -55,27 +61,43 @@ def send_ntfy_alert(message, logger):
     except Exception as ntfy_err:
         logger.error(f"[알림] ntfy 통신 에러 발생: {ntfy_err}")
 
-def setup_logger():
-    """로그 폴더를 생성하고 로거를 설정하는 함수"""
-    if not os.path.exists(LOG_DIR):
-        os.makedirs(LOG_DIR)
 
-    log_file_path = os.path.join(LOG_DIR, 'mission_update.log')
-    logger = logging.getLogger("MissionLogger")
+
+
+def setup_logger():
+    """로그 폴더를 생성하고 로거를 설정"""
+    os.makedirs(LOG_DIR, exist_ok=True)
+
+    log_file_path = os.path.join(LOG_DIR, 'mission_json_gen.log')
+
+    logger = logging.getLogger("MissionJsonGenLogger")
     logger.setLevel(logging.INFO)
 
-    formatter = logging.Formatter('%(asctime)s [%(levelname)s] %(message)s', datefmt='%Y-%m-%d %H:%M:%S')
+    # 중복 핸들러 방지
+    if logger.handlers:
+        return logger
 
-    if not logger.handlers:
-        file_handler = logging.FileHandler(log_file_path, encoding='utf-8')
-        file_handler.setFormatter(formatter)
-        logger.addHandler(file_handler)
+    formatter = logging.Formatter(
+        '[%(asctime)s] [mission_json_gen.py] %(message)s',
+        datefmt='%Y-%m-%d %H:%M:%S'
+    )
 
-        console_handler = logging.StreamHandler()
-        console_handler.setFormatter(formatter)
-        logger.addHandler(console_handler)
+    # 파일 로그
+    file_handler = logging.FileHandler(
+        log_file_path,
+        encoding='utf-8'
+    )
+    file_handler.setFormatter(formatter)
+    logger.addHandler(file_handler)
+
+    # 콘솔 로그
+    console_handler = logging.StreamHandler()
+    console_handler.setFormatter(formatter)
+    logger.addHandler(console_handler)
 
     return logger
+
+
 
 def generate_year_dates(year):
     """지정된 연도의 1월 1일부터 12월 31일까지 모든 날짜 리스트를 생성"""
@@ -187,6 +209,9 @@ def update_mission_cache(logger):
 
 if __name__ == "__main__":
     main_logger = setup_logger()
-    main_logger.info("================ 예정업무 1년치 단독 배치 시작 ================")
+
+    main_logger.info("========== 예정업무 1년치 배치 시작 ==========")
+
     update_mission_cache(main_logger)
-    main_logger.info("================ 예정업무 1년치 단독 배치 완료 ================")
+
+    main_logger.info("========== 예정업무 1년치 배치 완료 ==========")
