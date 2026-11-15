@@ -2,3 +2,14 @@
  - 팀별, schedule.xlsx 를 만든다.
  - script "python mission_json_gen.py 202X" 와 같이, schedule_202X..xlsx 가 만들어진 년도를 지정한다.
  ** 404.html, index.html 에서는 알아서, 출력하고자 하는 년도의 json 을 fetch 하여 출력한다.
+
+
+oxisnail@fileserver:~/sbh/script$ python ./schedule_json_gen.py 2027
+[2026-11-15 15:19:44] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 시작 ================
+[2026-11-15 15:19:44] [schedule_json_gen.py] [INFO] [시간표] target year: 2027 기준 캐시 업데이트 시작
+[2026-11-15 15:19:44] [schedule_json_gen.py] [INFO] [시간표] schedule_2027_bio.xlsm 캐시 업데이트 시작
+[2026-11-15 15:19:47] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2027_bio.json (총 365일치 완료)
+[2026-11-15 15:19:47] [schedule_json_gen.py] [INFO] [시간표] schedule_2027_power.xlsm 캐시 업데이트 시작
+[2026-11-15 15:19:50] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2027_power.json (총 365일치 완료)
+[2026-11-15 15:19:50] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 완료 ================
+oxisnail@fileserver:~/sbh/script$

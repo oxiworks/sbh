@@ -30,3 +30,7 @@ From_fileserver
 From_fileserver
 
 [2026-11-15 13:41:08] [mission_bio_alarm.py] - NTFY.SH 전송 완료 (Target: sbhtest)
+[2026-11-15 14:31:53] [mission_bio_alarm.py] ### 미션 알림 데몬 기동 ###
+[2026-11-15 16:30:02] [mission_bio_alarm.py] [⏱️ ALARM TIME] 2026/11/15 16:30
+[2026-11-15 16:30:02] [mission_bio_alarm.py] [검색결과] 대상날짜: 2026/11/15 / 근무형태: 당직
+[2026-11-15 16:30:02] [mission_bio_alarm.py] - 근무형태 '당직'의 알림시간은 07:30이므로 현재 16:30에는 전송하지 않습니다.

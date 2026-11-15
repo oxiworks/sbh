@@ -23,3 +23,45 @@
 [2026-11-15 13:59:08] [schedule_json_gen.py] [INFO] [시간표] schedule_2027_power.xlsm 캐시 업데이트 시작
 [2026-11-15 13:59:11] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2027_power.json (총 366일치 완료)
 [2026-11-15 13:59:11] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 완료 ================
+[2026-11-15 14:30:35] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 시작 ================
+[2026-11-15 14:30:35] [schedule_json_gen.py] [INFO] [시간표] target year: 2026 기준 캐시 업데이트 시작
+[2026-11-15 14:30:35] [schedule_json_gen.py] [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+[2026-11-15 14:30:40] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 365일치 완료)
+[2026-11-15 14:30:40] [schedule_json_gen.py] [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+[2026-11-15 14:30:43] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 365일치 완료)
+[2026-11-15 14:30:43] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 완료 ================
+[2026-11-15 14:30:51] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 시작 ================
+[2026-11-15 14:30:51] [schedule_json_gen.py] [INFO] [시간표] target year: 2027 기준 캐시 업데이트 시작
+[2026-11-15 14:30:51] [schedule_json_gen.py] [INFO] [시간표] schedule_2027_bio.xlsm 캐시 업데이트 시작
+[2026-11-15 14:30:55] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2027_bio.json (총 365일치 완료)
+[2026-11-15 14:30:55] [schedule_json_gen.py] [INFO] [시간표] schedule_2027_power.xlsm 캐시 업데이트 시작
+[2026-11-15 14:30:57] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2027_power.json (총 365일치 완료)
+[2026-11-15 14:30:57] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 완료 ================
+[2026-11-15 15:19:35] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 시작 ================
+[2026-11-15 15:19:35] [schedule_json_gen.py] [INFO] [시간표] target year: 2026 기준 캐시 업데이트 시작
+[2026-11-15 15:19:35] [schedule_json_gen.py] [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+[2026-11-15 15:19:37] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 365일치 완료)
+[2026-11-15 15:19:37] [schedule_json_gen.py] [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+[2026-11-15 15:19:39] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 365일치 완료)
+[2026-11-15 15:19:39] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 완료 ================
+[2026-11-15 15:19:44] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 시작 ================
+[2026-11-15 15:19:44] [schedule_json_gen.py] [INFO] [시간표] target year: 2027 기준 캐시 업데이트 시작
+[2026-11-15 15:19:44] [schedule_json_gen.py] [INFO] [시간표] schedule_2027_bio.xlsm 캐시 업데이트 시작
+[2026-11-15 15:19:47] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2027_bio.json (총 365일치 완료)
+[2026-11-15 15:19:47] [schedule_json_gen.py] [INFO] [시간표] schedule_2027_power.xlsm 캐시 업데이트 시작
+[2026-11-15 15:19:50] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2027_power.json (총 365일치 완료)
+[2026-11-15 15:19:50] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 완료 ================
+[2026-11-15 17:22:24] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 시작 ================
+[2026-11-15 17:22:24] [schedule_json_gen.py] [INFO] [시간표] target year: 2026 기준 캐시 업데이트 시작
+[2026-11-15 17:22:24] [schedule_json_gen.py] [INFO] [시간표] schedule_2026_bio.xlsm 캐시 업데이트 시작
+[2026-11-15 17:22:28] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json (총 365일치 완료)
+[2026-11-15 17:22:28] [schedule_json_gen.py] [INFO] [시간표] schedule_2026_power.xlsm 캐시 업데이트 시작
+[2026-11-15 17:22:29] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2026_power.json (총 365일치 완료)
+[2026-11-15 17:22:29] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 완료 ================
+[2026-11-15 17:23:15] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 시작 ================
+[2026-11-15 17:23:15] [schedule_json_gen.py] [INFO] [시간표] target year: 2027 기준 캐시 업데이트 시작
+[2026-11-15 17:23:15] [schedule_json_gen.py] [INFO] [시간표] schedule_2027_bio.xlsm 캐시 업데이트 시작
+[2026-11-15 17:23:16] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2027_bio.json (총 365일치 완료)
+[2026-11-15 17:23:16] [schedule_json_gen.py] [INFO] [시간표] schedule_2027_power.xlsm 캐시 업데이트 시작
+[2026-11-15 17:23:18] [schedule_json_gen.py] [INFO] [시간표] 성공: /home/oxisnail/sbh/script/data/schedule_2027_power.json (총 365일치 완료)
+[2026-11-15 17:23:18] [schedule_json_gen.py] [INFO] ================ 시간표 캐시 업데이트 완료 ================

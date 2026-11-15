@@ -1,12 +1,13 @@
 import base64
 import pandas as pd
+import datetime
+from datetime import datetime, timedelta
 import json
 import os
 import logging
 import socket
 import requests
 from urllib.parse import quote
-from datetime import datetime, timedelta
 
 # ==============================================================================
 # CONFIGURATION PART (설정 및 파일 경로 정의)
@@ -19,7 +20,7 @@ LOG_DIR = os.path.join(BASE_DIR, 'logs')
 TEAM_NAME = "bio"
 
 # 현재 연도를 자동으로 가져옴 (예: 2026)
-CURRENT_YEAR = datetime.datetime.now().strftime("%Y")
+CURRENT_YEAR = datetime.now().strftime("%Y")
 
 # 1. 파일 설정 (연도 및 팀명 자동 반영)
 MISSION_FILE = f'mission_{CURRENT_YEAR}_{TEAM_NAME}.xlsx'
@@ -214,4 +215,3 @@ if __name__ == "__main__":
 
     update_mission_cache(main_logger)
 
-    main_logger.info("========== 예정업무 1년치 배치 완료 ==========")
