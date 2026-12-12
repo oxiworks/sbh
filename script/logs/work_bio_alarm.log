@@ -16124,3 +16124,462 @@
 [2026-12-12 15:47:20] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
 [2026-12-12 15:47:20] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
 [2026-12-12 15:47:20] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:48:06] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:48
+[2026-12-12 15:48:06] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:48:06] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:48:06] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:48:06] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:48:06] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:48:06] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:48:06] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:49:38] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:49
+[2026-12-12 15:49:38] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:49:38] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:49:38] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:49:38] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:49:38] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:49:38] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:49:38] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:50:24] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:50
+[2026-12-12 15:50:24] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:50:24] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:50:24] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:50:24] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:50:24] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:50:24] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:50:24] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:51:10] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:51
+[2026-12-12 15:51:10] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:51:10] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:51:10] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:51:10] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:51:10] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:51:10] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:51:10] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:52:42] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:52
+[2026-12-12 15:52:42] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:52:42] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:52:42] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:52:42] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:52:42] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:52:42] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:52:42] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:53:28] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:53
+[2026-12-12 15:53:28] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:53:28] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:53:28] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:53:28] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:53:28] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:53:28] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:53:28] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:54:14] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:54
+[2026-12-12 15:54:14] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:54:14] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:54:14] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:54:14] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:54:14] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:54:14] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:54:14] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:55:00] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:55
+[2026-12-12 15:55:00] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:55:00] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:55:00] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:55:00] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:55:00] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:55:00] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:55:00] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:56:32] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:56
+[2026-12-12 15:56:32] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:56:32] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:56:32] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:56:32] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:56:32] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:56:32] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:56:32] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:57:18] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:57
+[2026-12-12 15:57:18] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:57:18] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:57:18] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:57:18] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:57:18] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:57:18] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:57:18] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:58:04] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:58
+[2026-12-12 15:58:04] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:58:04] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:58:04] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:58:04] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:58:04] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:58:04] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:58:04] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 15:59:36] [work_bio_alarm.py] [CHECK] 분 검사 시작: 15:59
+[2026-12-12 15:59:36] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 15:59:36] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 15:59:36] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 15:59:36] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 15:59:36] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 15:59:36] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 15:59:36] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:00:22] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:00
+[2026-12-12 16:00:22] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:00:22] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:00:22] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:00:22] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:00:22] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:00:22] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:00:22] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:01:08] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:01
+[2026-12-12 16:01:08] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:01:08] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:01:08] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:01:08] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:01:08] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:01:08] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:01:08] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:02:40] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:02
+[2026-12-12 16:02:40] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:02:40] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:02:40] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:02:40] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:02:40] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:02:40] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:02:40] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:03:26] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:03
+[2026-12-12 16:03:26] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:03:26] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:03:26] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:03:26] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:03:26] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:03:26] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:03:26] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:04:12] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:04
+[2026-12-12 16:04:12] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:04:12] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:04:12] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:04:12] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:04:12] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:04:12] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:04:12] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:05:44] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:05
+[2026-12-12 16:05:44] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:05:44] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:05:44] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:05:44] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:05:44] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:05:44] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:05:44] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:06:30] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:06
+[2026-12-12 16:06:30] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:06:30] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:06:30] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:06:30] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:06:30] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:06:30] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:06:30] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:07:16] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:07
+[2026-12-12 16:07:16] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:07:16] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:07:16] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:07:16] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:07:16] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:07:16] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:07:16] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:08:02] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:08
+[2026-12-12 16:08:02] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:08:02] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:08:02] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:08:02] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:08:02] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:08:02] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:08:02] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:09:34] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:09
+[2026-12-12 16:09:34] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:09:34] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:09:34] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:09:34] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:09:34] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:09:34] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:09:34] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:10:20] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:10
+[2026-12-12 16:10:20] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:10:20] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:10:20] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:10:20] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:10:20] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:10:20] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:10:20] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:11:06] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:11
+[2026-12-12 16:11:06] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:11:06] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:11:06] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:11:06] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:11:06] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:11:06] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:11:06] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:12:38] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:12
+[2026-12-12 16:12:38] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:12:38] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:12:38] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:12:38] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:12:38] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:12:38] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:12:38] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:13:24] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:13
+[2026-12-12 16:13:24] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:13:24] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:13:24] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:13:24] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:13:24] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:13:24] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:13:24] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
+[2026-12-12 16:14:10] [work_bio_alarm.py] [CHECK] 분 검사 시작: 16:14
+[2026-12-12 16:14:10] [work_bio_alarm.py] [DATE] today=2026/12/12, yesterday=2026/12/11, weekday=토
+[2026-12-12 16:14:10] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/schedule_2026_bio.json
+[2026-12-12 16:14:10] [work_bio_alarm.py] [JSON] 로드 성공: /home/oxisnail/sbh/script/data/bio_task.json
+[2026-12-12 16:14:10] [work_bio_alarm.py] [POSITION] 야간 위치 발견: 글로벌
+[2026-12-12 16:14:10] [work_bio_alarm.py] [POSITION] 주간 위치 발견: 외곽2
+[2026-12-12 16:14:10] [work_bio_alarm.py] [STATUS] today_type=당직, yesterday_type=주간, pos_today=글로벌, pos_yesterday=외곽2, weekend=True, holiday=False
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK] 총 task 수: 9
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK:999] 검사 시작 - 테스트 알람
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK:999] SKIP 종료일 이후 (20261212 > 20260519)
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK:2] 검사 시작 - 환풍기 및 전등 끄기
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK:3] 검사 시작 - 검침 시작
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK:4] 검사 시작 - 주간 인수인계
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK:5] 검사 시작 - 야간 인수인계
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK:6] 검사 시작 - 비번날 아침 환풍기 가동
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK:7] 검사 시작 - 비번날 아침 환풍기 정지
+[2026-12-12 16:14:10] [work_bio_alarm.py] [TASK:12] 검사 시작 - 비번날 아침 냉난방기 작동 확인
