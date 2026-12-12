@@ -1,7 +1,11 @@
 1. 다른년도, 시간표 출력시 작업
- - 팀별, schedule.xlsx 를 만든다.
- - script "python mission_json_gen.py 202X" 와 같이, schedule_202X..xlsx 가 만들어진 년도를 지정한다.
+ - 팀별, schedule "bio" , "power" .xlsx 를 만든다.
+ - script "python schedule_json_gen.py 202X" 와 같이, schedule_202X..xlsx 가 만들어진 년도를 지정한다.
+   ex) python schedule_json_gen.py 2028
+ - py 뒤에 변수가 없으면, 현재년도 스케줄 반영
+
  ** 404.html, index.html 에서는 알아서, 출력하고자 하는 년도의 json 을 fetch 하여 출력한다.
+ ** 서비스 재시작 등 불필요함
 
 
 oxisnail@fileserver:~/sbh/script$ python ./schedule_json_gen.py 2027
