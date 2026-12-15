@@ -70,6 +70,7 @@ CURRENT_YEAR = datetime.datetime.now().strftime("%Y")
 
 # 3. 팀별 맞춤 파일 및 로그 자동 바인딩
 JSON_CACHE_FILE = os.path.join(DATA_DIR, f"schedule_{CURRENT_YEAR}_{TEAM_NAME}.json")
+OVERRIDE_FILE = os.path.join(DATA_DIR, f"override_schedule_{CURRENT_YEAR}_{TEAM_NAME}.json")
 TASK_FILE = os.path.join(DATA_DIR, f"{TEAM_NAME}_task.json")
 LOG_FILE = os.path.join(LOG_DIR, f"work_{TEAM_NAME}_alarm.log")
 
@@ -159,6 +160,45 @@ def load_json(path):
         log_message(f"[JSON] 로드 실패: {path} / {str(e)}")
         return None
 
+def apply_schedule_override(day_info, override_data, date_str):
+    """지정 날짜의 주간/야간 근무자만 원본 일정에 부분 적용"""
+    if not isinstance(day_info, dict) or not isinstance(override_data, dict):
+        return
+
+    day_override = override_data.get(date_str, {})
+    if not isinstance(day_override, dict):
+        log_message(f"[OVERRIDE] 잘못된 날짜 데이터 형식: {date_str}")
+        return
+
+    # 이 두 항목만 오버라이드 허용. work_type, holiday 등은 변경하지 않음.
+    for shift_key in ("day_workers", "night_workers"):
+        shift_override = day_override.get(shift_key, {})
+        if not isinstance(shift_override, dict):
+            if shift_key in day_override:
+                log_message(f"[OVERRIDE] 잘못된 데이터 형식: {date_str} / {shift_key}")
+            continue
+
+        original_workers = day_info.get(shift_key)
+        if not isinstance(original_workers, dict):
+            log_message(f"[OVERRIDE] 원본 일정 형식 오류: {date_str} / {shift_key}")
+            continue
+
+        for position, worker_name in shift_override.items():
+            if position not in original_workers:
+                log_message(f"[OVERRIDE] 존재하지 않는 위치 무시: {date_str} / {shift_key} / {position}")
+                continue
+            if not isinstance(worker_name, str) or not worker_name.strip():
+                log_message(f"[OVERRIDE] 잘못된 근무자 값 무시: {date_str} / {shift_key} / {position}")
+                continue
+
+            old_name = original_workers[position]
+            original_workers[position] = worker_name.strip()
+            log_message(
+                f"[OVERRIDE] {date_str} {shift_key}.{position}: "
+                f"{old_name} -> {worker_name.strip()}"
+            )
+
+
 def get_my_position(day_info, name):
     """기존 검사 대상자 위치 판별 엔진 알고리즘 그대로 복사"""
     if not day_info:
@@ -183,11 +223,11 @@ def get_my_position(day_info, name):
 def process_alarm_logic(target_now, is_test=False):
     """기존 핵심 알람 조건 판별 루프 코어 체계"""
     weekdays_kor = ["월", "화", "수", "목", "금", "토", "일"]
-    
+
     current_time = target_now.strftime("%H:%M")
     current_date_int = int(target_now.strftime("%Y%m%d"))
     current_day_kor = weekdays_kor[target_now.weekday()]
-    
+
     today_str = target_now.strftime("%Y/%m/%d")
     yesterday_str = (target_now - datetime.timedelta(days=1)).strftime("%Y/%m/%d")
 
@@ -212,6 +252,19 @@ def process_alarm_logic(target_now, is_test=False):
 
     t_info = schedule[today_str]
     y_info = schedule.get(yesterday_str)
+
+    # 오버라이드 파일은 선택 사항이며, 없거나 잘못된 경우 원본 일정을 그대로 사용.
+    override_data = {}
+    if os.path.exists(OVERRIDE_FILE):
+        loaded_override = load_json(OVERRIDE_FILE)
+        if isinstance(loaded_override, dict):
+            override_data = loaded_override
+        else:
+            log_message("[OVERRIDE] 파일을 읽을 수 없어 원본 일정 사용")
+
+    # 오늘/어제 일정에 각각 적용하여 어제 근무 조건도 동일하게 반영.
+    apply_schedule_override(t_info, override_data, today_str)
+    apply_schedule_override(y_info, override_data, yesterday_str)
 
     today_type = t_info.get('work_type', "미정")
     yesterday_type = y_info.get('work_type', "없음") if y_info else "없음"
@@ -338,7 +391,7 @@ if __name__ == "__main__":
     # 파라미터 기반 동적 수동 테스트 검증 분기 구현
     if len(sys.argv) > 1:
         input_date_str = sys.argv[1]  # 예: "2026/06/23"
-        
+
         try:
             # 테스트 날짜 데이터 타임 변환 (시간은 임의로 현재 시각 세팅하여 조건 스캔 유도)
             current_real_time = datetime.datetime.now()
